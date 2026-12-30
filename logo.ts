@@ -1,0 +1,2 @@
+// The Praxis mark, kept as a data address so it works in one file.
+export const LOGO = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#8c1d2f"/><path d="M49 22A20 20 0 1 0 52 33" fill="none" stroke="#fff" stroke-width="4"/><path d="M43 24L53 26L54 15Z" fill="#fff"/><path d="M26 21H35C45 21 45 36 35 36H31V44H35V46H24V44H26V23H24V21ZM31 23V34H34C40 34 40 23 34 23Z" fill="#fff"/></svg>')}`;
