@@ -507,7 +507,7 @@ function home() {
       h("div", { class: "row" }, button(back.preview ? "Try the studio" : back.session ? "Open the studio" : "Start designing", start), guest() && button("Sign in", () => visit("signin"), "ghost"))),
     h("section", { class: "statement" },
       h("h2", {}, "AI can deliver content. So what is your lecture for?"),
-      h("p", {}, "It is time to rethink teaching and learning, not just course delivery.")),
+      h("p", {}, "It is time to rethink teaching and learning.")),
     h("section", {},
       h("p", { class: "eyebrow" }, "Aligned by design. Improved by evidence."),
       h("div", { class: "columns" },
